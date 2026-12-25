@@ -12,8 +12,11 @@ the people behind the data.
 
 ## What I work with
 **Languages:** Python · SQL · R
+
 **ML & AI:** TensorFlow · scikit-learn · computer vision · neural networks
+
 **Data:** pandas · PostgreSQL / Supabase · data pipelines
+
 **Visualisation:** Tableau · R Shiny · Excel
 
 ## Featured projects
