@@ -5,7 +5,9 @@ dashboards and data pipelines, with a particular interest in understanding
 the people behind the data.
 
 🎓 MSc Data Science (Professional), James Cook University
+
 🧠 BA Psychology, Marmara University
+
 📍 Cairns, Australia · open to remote and hybrid roles
 
 ## What I work with
